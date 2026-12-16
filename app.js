@@ -1432,10 +1432,10 @@ const installCmd = document.getElementById("install-cmd");
 copyBtn.addEventListener("click", async () => {
   try {
     await navigator.clipboard.writeText(installCmd.textContent);
-    copyBtn.textContent = "Copied!";
-    setTimeout(() => (copyBtn.textContent = "Copy"), 1600);
+    copyBtn.textContent = "Copié !";
+    setTimeout(() => (copyBtn.textContent = "Copier"), 1600);
   } catch {
-    copyBtn.textContent = "Select & Ctrl+C";
+    copyBtn.textContent = "Ctrl+C";
   }
 });
 
